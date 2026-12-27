@@ -32,6 +32,10 @@ Alternatively, run end-to-end from the command line:
 jupyter nbconvert --to notebook --execute Fixed_Budget_Appendix.ipynb
 ```
 
+## Figures
+
+Running the notebook writes the five computed figures in the paper to `figs/` as PDF files.
+
 ## Dependencies
 
-Python 3.9 or later, with NumPy, SciPy, pandas, Matplotlib, and Seaborn. Versions are pinned loosely in `requirements.txt`.
+Python 3.9 or later, with NumPy, SciPy, pandas, and Matplotlib. Versions are pinned loosely in `requirements.txt`.
